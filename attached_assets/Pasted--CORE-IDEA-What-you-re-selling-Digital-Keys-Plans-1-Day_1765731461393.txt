@@ -1,0 +1,526 @@
+🔑 CORE IDEA (What you’re selling)
+
+Digital Keys
+
+Plans:
+
+🕒 1 Day Key – ₹200
+
+📅 1 Week Key – ₹700
+
+
+Auto-delivery after payment
+
+
+🌐 MUST-HAVE PAGES (Official look)
+
+1️⃣ Home Page
+
+Clean + trust vibes
+
+Hero section:
+“Official Key Store – Secure & Instant Access”
+
+Show plans (Day / Week)
+
+Why choose us (icons)
+
+CTA: Buy Now
+
+
+2️⃣ About Us
+
+Official tone
+
+Who we are
+
+Why keys are safe
+
+Since year (example: “Serving since 2018”)
+
+Mission & Trust
+
+
+3️⃣ Pricing / Plans Page
+
+Cards style
+
+Day Key – ₹200
+
+Week Key – ₹700
+
+Features per plan
+
+Buy button
+
+
+4️⃣ Register Page
+
+Username
+
+Email
+
+Password
+
+Confirm password
+
+Email verification (optional but 🔥)
+
+5️⃣ Login Page
+
+Email / Username
+
+Password
+
+Forgot password
+
+Secure login badge
+
+6️⃣ User Dashboard (Very important)
+
+After login user sees:
+
+Active key status
+
+Expiry date & time
+
+Purchase history
+
+Copy key button
+
+Download / Access button
+
+💳 PAYMENT SYSTEM (Choose style)
+
+Option A – Manual (Start safe)
+
+UPI QR
+
+User uploads payment screenshot
+
+Admin approves → key delivered
+
+
+Option B – Auto (Pro)
+
+Razorpay / Cashfree
+
+Auto payment success
+
+Auto key generate & deliver
+
+
+🔐 KEY SYSTEM (Main Brain)
+
+owner upload the keys.
+
+Key format example:
+
+Vision_Day_AtHt8xtY76
+Vision_week_xjdje282Hhd
+
+Key expiry auto-check
+
+🧾 EXTRA OFFICIAL FEATURES (Highly recommended)
+
+✅ Terms & Conditions Page
+
+No refund after key use
+
+Misuse = ban
+
+Fair usage rules
+
+
+✅ Privacy Policy Page
+
+Data safety
+
+No sharing info
+
+
+✅ Refund Policy
+
+Refund only if key not delivered
+
+Clear rules = trust
+
+
+
+---
+
+📩 SUPPORT SYSTEM
+
+Choose one:
+
+Contact form (Email)
+
+Telegram support button
+
+WhatsApp button
+
+
+
+---
+
+🛡️ SECURITY FEATURES
+
+Password hashing
+
+Login rate limit
+
+Admin panel protected
+
+SQL injection protection
+
+
+
+---
+
+🧑‍💼 ADMIN PANEL (Owner Control)
+
+You get:
+
+Add / delete keys
+
+Approve payments
+
+Ban users
+
+See revenue
+
+Change prices
+
+Expiry control
+
+
+
+---
+
+🌈 UI / STYLE VIBE
+
+Dark premium theme 🔥
+
+Glassmorphism cards
+
+Mobile-friendly
+
+Fast loading
+
+Official brand feel
+
+
+Say less 😤
+This is gonna be proper official SaaS-level key store, not some cheap panel.
+
+Below is ONLY FEATURES + FLOW (text).
+No code yet. You approve → I drop full PHP backend + admin panel + bot flows.
+
+
+---
+
+🔥 ADVANCED ADMIN PANEL (PRO LEVEL)
+
+🧑‍💼 Admin Roles
+
+Super Admin
+
+Staff / Support
+
+Finance Manager Each role = limited access (no mistakes, no leaks)
+
+
+
+---
+
+📊 Admin Dashboard (Main Screen)
+
+Today sales
+
+Total revenue
+
+Active keys
+
+Expired keys
+
+Failed payments
+
+Gateway success rate
+
+Live user count
+
+
+
+---
+
+🔑 Key Management (Advanced)
+
+Bulk key generator
+
+Auto expiry (day/week)
+
+Pause / Resume keys
+
+Revoke key anytime
+
+Bind key to:
+
+IP (optional)
+
+Device ID (optional)
+
+
+View key usage logs
+
+
+
+---
+
+💳 Payment Gateway Control
+
+Multiple gateways support
+
+Enable / disable gateway
+
+Webhook verification
+
+Anti-fake payment system
+
+Auto retry if webhook fails
+
+Manual override (admin approve)
+
+
+
+---
+
+👤 User Management
+
+View user full profile
+
+Purchase history
+
+Active / expired keys
+
+Login IP logs
+
+Ban / Unban user
+
+Force logout user
+
+Reset user password
+
+
+
+---
+
+🎟️ Coupon & Offers System
+
+Fixed discount (₹100 off)
+
+Percentage discount (10%)
+
+Expiry date
+
+Usage limit
+
+One-time / multi-use
+
+
+
+---
+
+📬 Delivery System (Multi-Channel)
+
+Admin can ON/OFF:
+
+Telegram Bot
+
+WhatsApp API
+
+Gmail SMTP
+
+
+Each delivery log stored ✔️
+
+
+---
+
+🧾 Refund & Dispute Panel
+
+Refund request list
+
+Payment proof view
+
+Refund approve / reject
+
+Auto revoke key on refund
+
+Refund reason logging
+
+
+
+---
+
+🛡️ Security & Anti-Abuse
+
+Multiple account detection
+
+Same IP abuse alert
+
+VPN / Proxy detect
+
+Rate limit per user
+
+CSRF protection
+
+Admin action logs
+
+
+
+---
+
+⚡ OPTIONAL NEXT-LEVEL FEATURES (YOU ASKED)
+
+🤖 Telegram Bot Integration
+
+Flow:
+
+User buys key on website
+
+Bot auto sends:
+
+Key
+
+Expiry
+
+Copy button
+
+
+/mykeys command
+
+/support command
+
+Auto delete sensitive messages (timer)
+
+
+
+---
+
+📱 WhatsApp Auto Delivery
+
+Flow:
+
+User enters WhatsApp number
+
+After payment:
+
+Key sent instantly
+
+Expiry info included
+
+
+Resend option from dashboard
+
+📧 Gmail Delivery
+
+Flow:
+
+Professional mail
+
+Branded template
+
+Key + expiry + support links
+
+Delivery confirmation log
+
+
+🧠 Smart Automation
+
+Auto expire keys (cron)
+
+Auto reminder before expiry
+
+Auto upsell mail / TG message
+
+Auto daily sales report to admin TG
+
+
+🧭 FULL USER FLOW (START → END)
+
+1. User registers
+
+
+2. Login to dashboard
+
+
+3. Select plan (Day / Week)
+
+
+4. Pay via gateway
+
+
+5. Payment verified by webhook
+
+
+6. Key auto generated
+
+
+7. Key delivered via:
+
+Telegram
+
+WhatsApp
+
+Gmail
+
+
+
+8. Key visible in dashboard
+
+
+9. Expiry auto tracked
+
+
+10. Admin monitoring everything
+
+
+
+
+---
+
+🧭 ADMIN FLOW
+
+1. Admin login
+
+
+2. View real-time dashboard
+
+
+3. Monitor payments
+
+
+4. Control keys
+
+
+5. Manage users
+
+
+6. Handle refunds
+
+
+7. Push announcements
+
+
+8. View logs
+
+
+
+
+---
+
+Now you reply with:
+
+✅ Approved all or
+
+❌ Remove / change these points: (list)
