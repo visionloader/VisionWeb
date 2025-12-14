@@ -1,0 +1,296 @@
+🎨 ADVANCED UI / UX FEATURES (NEXT-LEVEL)
+
+🧑‍🎨 USER UI CUSTOMIZATION (User-Controlled)
+
+🎭 Theme Switcher
+
+Dark / Light
+
+Midnight / Neon / Glass
+
+System default auto-detect
+
+Saves per user (DB + cookie)
+
+
+
+---
+
+🎨 Accent Color Picker
+
+User selects primary color
+
+Buttons, badges update live
+
+Reset to default option
+
+
+
+---
+
+🖼️ Dashboard Layout Switch
+
+Card view
+
+Compact list view
+
+Minimal mode (only key + expiry)
+
+
+
+---
+
+🔠 Font Preferences
+
+Normal / Rounded / Tech-style font
+
+Font size slider (accessibility 🔥)
+
+
+
+---
+
+🧭 SMART DASHBOARD UX
+
+📦 Key Cards (Interactive)
+
+Each key card shows:
+
+Status badge (Active / Expired / Revoked)
+
+Expiry countdown timer
+
+Copy key (1-click)
+
+Hide / show key (eye icon)
+
+QR view (optional)
+
+
+
+---
+
+⏳ Live Expiry Countdown
+
+Real-time timer
+
+Color changes near expiry
+
+“Renew now” button auto appears
+
+
+
+---
+
+🔔 In-App Notifications
+
+Payment success
+
+Key delivered
+
+Key expiring soon
+
+Admin announcements
+
+
+(No page refresh, smooth vibes)
+
+
+---
+
+🧠 SMART USER EXPERIENCE
+
+🚀 First-Time User Tour
+
+Highlight dashboard sections
+
+“Next / Skip” guided overlay
+
+Shows only once
+
+
+
+---
+
+📜 Activity Timeline
+
+Login
+
+Purchase
+
+Key used
+
+Expired Clean timeline UI
+
+
+
+---
+
+🔍 Search & Filters
+
+Search keys
+
+Filter by:
+
+Active
+
+Expired
+
+Plan type
+
+
+Sort by expiry / purchase date
+
+
+
+---
+
+💳 PAYMENT UX POLISH
+
+🧾 Smart Payment Status UI
+
+Pending → Processing → Success
+
+Animated status bar
+
+Auto-refresh on webhook
+
+
+
+---
+
+🔁 Retry Payment UI
+
+One-click retry
+
+Switch gateway option
+
+No duplicate orders
+
+
+
+---
+
+📱 MOBILE-FIRST UI (Important)
+
+Thumb-friendly buttons
+
+Bottom navigation bar
+
+Swipe actions on key cards
+
+Full PWA-ready design
+
+
+
+---
+
+🛠️ SETTINGS PANEL (User Side)
+
+User can manage:
+
+Password change
+
+Email update
+
+Telegram connect / disconnect
+
+WhatsApp connect / disconnect
+
+Notification preferences
+
+Delete account (with confirm)
+
+
+
+---
+
+🧩 ADVANCED VISUAL EFFECTS
+
+(Optional toggles for performance)
+
+Glassmorphism cards
+
+Neon borders on active keys
+
+Subtle hover animations
+
+Skeleton loaders (no blank screens)
+
+Smooth page transitions
+
+
+
+---
+
+🌍 MULTI-LANGUAGE UI
+
+English (default)
+
+Hindi (optional)
+
+Auto detect browser language
+
+Admin can add more later
+
+
+
+---
+
+🧑‍💼 ADMIN UI POWERS (Extra 🔥)
+
+🧱 Admin Theme Control
+
+Admin-only dark panel
+
+Density control (compact / comfy)
+
+
+
+---
+
+📊 Visual Analytics
+
+Charts for:
+
+Sales
+
+Key usage
+
+Expiry stats
+
+
+Click chart → drill down details
+
+
+
+---
+
+🧠 Smart Alerts
+
+Spike in failed payments
+
+Abuse detected
+
+Key sharing alert
+
+Low stock warning
+
+
+
+---
+
+🧬 BRANDING CONTROL (Owner Level)
+
+Upload logo
+
+Change site name
+
+Footer text
+
+Email template branding
+
+Bot message branding
+
+
+(No code edits needed)

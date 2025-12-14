@@ -12,6 +12,8 @@ export function Navbar() {
     { name: "Home", path: "/" },
     { name: "About", path: "/about" },
     { name: "Pricing", path: "/pricing" },
+    { name: "Dashboard", path: "/dashboard" },
+    { name: "Settings", path: "/settings" },
   ];
 
   return (
